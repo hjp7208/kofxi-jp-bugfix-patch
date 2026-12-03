@@ -1,0 +1,35 @@
+{
+  "scope": "All package files except inventory.json itself. Archive hash is recorded separately to avoid circular hashing.",
+  "files": [
+    {
+      "path": "LICENSE-MGE-REFERENCE.txt",
+      "size": 1441,
+      "sha256": "0e428b921cd347264baee245641fac3434c86172b69db05050f5f77a0c6d3b66"
+    },
+    {
+      "path": "NOTICE.md",
+      "size": 2988,
+      "sha256": "13c6c28c0d30571fb2d0ef5a66cdf3b9e080ce2fbba832f8b8385837d7a9bf87"
+    },
+    {
+      "path": "README.md",
+      "size": 6642,
+      "sha256": "8ef3591b0e930a1c0b19fd146d079fdd39a7f13728c3414f42c3f539254b4101"
+    },
+    {
+      "path": "VALIDATION.md",
+      "size": 3039,
+      "sha256": "066a20d111c423bf145f351cef4096c9f5aeded87d0784d101e58806e79e8210"
+    },
+    {
+      "path": "apply.cjs",
+      "size": 3801,
+      "sha256": "13e33fdb059fcd04f743c5f795fe7f9a71fb983d3012d977f83017ce685936ed"
+    },
+    {
+      "path": "patch.json",
+      "size": 15882,
+      "sha256": "9af6e68c8682d9dc8d1b3bd1a40d868fc48a79b6d3bdc519cf270201f475434e"
+    }
+  ]
+}

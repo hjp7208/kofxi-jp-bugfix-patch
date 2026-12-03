@@ -1,0 +1,442 @@
+{
+  "inputHash": "3c8b0d6e986815a747755b8fac0b33c05244b66a6aec6c6f9a0e4c6eb8b0883b",
+  "inputSize": 2540208128,
+  "ids": [
+    "P1-01",
+    "P2-01",
+    "P2-02",
+    "P2-03",
+    "P2-04",
+    "P2-05",
+    "P2-05a",
+    "P3-01",
+    "P4-01",
+    "P4-02",
+    "P4-03",
+    "P4-04",
+    "P4-05",
+    "P4-06",
+    "P4-07",
+    "P5-01",
+    "P5-02",
+    "P5-03",
+    "P5-04"
+  ],
+  "operations": [
+    {
+      "id": "P4-01",
+      "offset": 666145652,
+      "beforeHash": "bd4fc42a21f1f860a1030e6eba23d53ecab71bd19297ab6c074381d4ecee0018",
+      "hex": "10"
+    },
+    {
+      "id": "P4-01",
+      "offset": 666145654,
+      "beforeHash": "beead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+      "hex": "20"
+    },
+    {
+      "id": "P4-02",
+      "offset": 663474599,
+      "beforeHash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "hex": "02"
+    },
+    {
+      "id": "P4-03",
+      "offset": 663472519,
+      "beforeHash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "hex": "02"
+    },
+    {
+      "id": "P4-04",
+      "offset": 661020087,
+      "beforeHash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "hex": "06"
+    },
+    {
+      "id": "P4-04",
+      "offset": 661020107,
+      "beforeHash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "hex": "06"
+    },
+    {
+      "id": "P4-05",
+      "offset": 661023625,
+      "beforeHash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "hex": "04"
+    },
+    {
+      "id": "P4-05",
+      "offset": 661023645,
+      "beforeHash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "hex": "04"
+    },
+    {
+      "id": "P4-05",
+      "offset": 661023665,
+      "beforeHash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "hex": "04"
+    },
+    {
+      "id": "P4-06",
+      "offset": 667425294,
+      "source": 667421084,
+      "length": 148,
+      "sourceHash": "762f75956e8b10005347cc8358aae170097940eeb0e7a3eb3729bf7a0052de41",
+      "edits": [
+        [
+          9,
+          8
+        ],
+        [
+          37,
+          8
+        ],
+        [
+          57,
+          8
+        ],
+        [
+          77,
+          8
+        ],
+        [
+          97,
+          8
+        ],
+        [
+          117,
+          8
+        ],
+        [
+          137,
+          8
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "insertAt": 20,
+      "insertSource": 615803554,
+      "insertLength": 6,
+      "insertHash": "6d30a2240f0be8cd65d314387d2e863b1829096c1593d02340fbfdeeda067400",
+      "beforeHash": "1592c3e1270e0d0cfba060fb3eb43dd9d9502a5bf942dce58753d7c40261bc5b",
+      "afterHash": "74eb5c7a866ff3a1596ab251af8ae5db59fff48994f3148b1555d7cc6d7f1503"
+    },
+    {
+      "id": "P4-06",
+      "offset": 667413824,
+      "beforeHash": "6d9719c7bc0599a544a310b8ba50b2a9c3889edf64ddc38cc68f8321792aff84",
+      "hex": "b02d0000"
+    },
+    {
+      "id": "P4-06",
+      "offset": 667413660,
+      "beforeHash": "eb6cae5afba668b3e9182c5dc60afb4a692a1ea00cafc3b9c41f1879be384237",
+      "hex": "4e2e0000"
+    },
+    {
+      "id": "P5-01",
+      "offset": 666147489,
+      "beforeHash": "ca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+      "hex": "01"
+    },
+    {
+      "id": "P5-02",
+      "offset": 661024437,
+      "beforeHash": "dbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+      "hex": "00"
+    },
+    {
+      "id": "P5-02",
+      "offset": 661024465,
+      "beforeHash": "dbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+      "hex": "00"
+    },
+    {
+      "id": "P5-02",
+      "offset": 661024485,
+      "beforeHash": "dbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+      "hex": "00"
+    },
+    {
+      "id": "P5-02",
+      "offset": 661024507,
+      "beforeHash": "dbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+      "hex": "00"
+    },
+    {
+      "id": "P5-02",
+      "offset": 661024543,
+      "beforeHash": "e7cf46a078fed4fafd0b5e3aff144802b853f8ae459a4f0c14add3314b7cc3a6",
+      "hex": "01"
+    },
+    {
+      "id": "P5-03",
+      "offset": 659791805,
+      "beforeHash": "67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+      "hex": "00"
+    },
+    {
+      "id": "P5-03",
+      "offset": 659791837,
+      "beforeHash": "67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+      "hex": "00"
+    },
+    {
+      "id": "P5-03",
+      "offset": 659791859,
+      "beforeHash": "67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+      "hex": "00"
+    },
+    {
+      "id": "P5-03",
+      "offset": 659791881,
+      "beforeHash": "67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+      "hex": "00"
+    },
+    {
+      "id": "P5-03",
+      "offset": 659791901,
+      "beforeHash": "67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+      "hex": "00"
+    },
+    {
+      "id": "P5-03",
+      "offset": 659791921,
+      "beforeHash": "67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+      "hex": "00"
+    },
+    {
+      "id": "P5-03",
+      "offset": 659791961,
+      "beforeHash": "ca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+      "hex": "01"
+    },
+    {
+      "id": "P5-03",
+      "offset": 659792003,
+      "beforeHash": "ca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+      "hex": "01"
+    },
+    {
+      "id": "P3-01",
+      "offset": 667430765,
+      "beforeHash": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+      "hex": "00"
+    },
+    {
+      "id": "P4-07",
+      "offset": 664957962,
+      "beforeHash": "dc0e9c3658a1a3ed1ec94274d8b19925c93e1abb7ddba294923ad9bde30f8cb8",
+      "hex": "07"
+    },
+    {
+      "id": "P4-07",
+      "offset": 664957998,
+      "beforeHash": "dc0e9c3658a1a3ed1ec94274d8b19925c93e1abb7ddba294923ad9bde30f8cb8",
+      "hex": "07"
+    },
+    {
+      "id": "P5-04",
+      "offset": 667429300,
+      "beforeHash": "084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+      "hex": "07"
+    },
+    {
+      "id": "P5-04",
+      "offset": 667429476,
+      "beforeHash": "084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+      "hex": "07"
+    },
+    {
+      "id": "P2-01",
+      "offset": 666152229,
+      "beforeHash": "beead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+      "hex": "00"
+    },
+    {
+      "id": "P2-02",
+      "offset": 663476297,
+      "beforeHash": "beead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+      "hex": "00"
+    },
+    {
+      "id": "P2-03",
+      "offset": 661031899,
+      "beforeHash": "beead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+      "hex": "00"
+    },
+    {
+      "id": "P2-04",
+      "offset": 661032175,
+      "beforeHash": "beead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+      "hex": "00"
+    },
+    {
+      "id": "P2-04",
+      "offset": 661032417,
+      "beforeHash": "beead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+      "hex": "00"
+    },
+    {
+      "id": "P2-05/P2-05a",
+      "offset": 662296335,
+      "beforeHash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "hex": "08"
+    },
+    {
+      "id": "P2-05/P2-05a",
+      "offset": 662493200,
+      "beforeHash": "b12dc850a3b0a3b79fc2255e175241ce20489fe45df93ff35c42c6c348df4fbf",
+      "hex": "a8"
+    },
+    {
+      "id": "P2-05/P2-05a",
+      "offset": 662493201,
+      "beforeHash": "dbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+      "hex": "04"
+    },
+    {
+      "id": "P2-05/P2-05a",
+      "offset": 662494200,
+      "beforeHash": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+      "hex": "35"
+    },
+    {
+      "id": "P2-05/P2-05a",
+      "offset": 662494201,
+      "beforeHash": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+      "hex": "35"
+    },
+    {
+      "id": "P2-05/P2-05a",
+      "offset": 662494202,
+      "beforeHash": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+      "hex": "35"
+    },
+    {
+      "id": "P2-05/P2-05a",
+      "offset": 662494203,
+      "beforeHash": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+      "hex": "7a"
+    },
+    {
+      "id": "P1-01",
+      "offset": 664934714,
+      "beforeHash": "4b68ab3847feda7d6c62c1fbcbeebfa35eab7351ed5e78f4ddadea5df64b8015",
+      "hex": "46"
+    },
+    {
+      "id": "P1-01",
+      "offset": 664934717,
+      "beforeHash": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+      "hex": "70"
+    },
+    {
+      "id": "P1-01",
+      "offset": 664934718,
+      "beforeHash": "18f5384d58bcb1bba0bcd9e6a6781d1a6ac2cc280c330ecbab6cb7931b721552",
+      "hex": "ff"
+    },
+    {
+      "id": "P1-01",
+      "offset": 664934719,
+      "beforeHash": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "hex": "ff"
+    },
+    {
+      "id": "VS-code",
+      "offset": 2518825216,
+      "beforeHash": "226d79c3c6160edad3ff81d1bfcb263846ed7691e54d8899bf7934b6d4f5f9fa",
+      "hex": "3a00083c004100ad044100ad084100a5d88a0c08000000009f00083c8097099101000a240b002a110000000003000a2408002a110000000005000a2405002a1100000000d08e0c0c000000000879050800000000a0ffbd270000b0ff0800b1ff1000b2ff1800b3ff2000b4ff2800b5ff3000b6ff21b020010400152403000a240200ca1600000000030015243a00103c004110369c00113c20ea312600000892100000150000000021200000ccc6050c020005242190400001000424ccc6050c0200052425484202001f2931a10020110000000001000924000009a28b8c0e0800000000020009249a0009110000000021900000219812020300689224000015000000000200349650008832100009240700091100000000400009241400091500000000010009244d8c0e0800000000ffff092401006892214009012b50150107004015000000000400151100000000ffffa826588c0e080000000021400000010068a225010424fc38050c2128000000208832060000110000000001000824030068a226010424fc38050c21280000010052260200482ed6ff00150c003126030008922100001100000000040008921e000011000000000100099202000a922b402a01020000110000000021484001030008240400a8160000000002002011000000000100292502000824000008a2050009a200800824060020110000000001000a240040083402002a110000000021400000080008a69b000a3c0a000924304149a1d58c0e08000000006c0b0c0c0000000021900000240013243a00043c204184343a00053c5040a5349c00083c0300401264db06951400a524acdd0695f2a5040c0000000021206002e40005243a00063c2041c634bce50c0c0200072421a000002140120201000991264034012b3808000041140080481400214828013a00063c0040c6342130c9000f00801200000000030009240400a916000000001400c624bb8c0e0800000000050009240600c916000000000100092403008916000000003a00063c7840c6344048140021400901fe000525bce50c0c2120600221401202010009910a00891600000000004114004048140021400901fe000525eeff64264000063c9835c634bce50c0c21380000010094262b409502d1ff001500000000010052260200482ebbff0015400173263000b6df2800b5df2000b4df1800b3df1000b2df0800b1df0000b0df6000bd2751790508000000003a00083c0541099103000a2404002a1500000000104200a1541b0c0800000000e0ffbd271800bfff1000a4ffbc7a060c000000003a00083c0541099102002a2d270040110000000010420a9124004011000000009c00083c50db08253a00093c0042293502000a2403000b2428000c255c010d2500002e9100008ea103002e910000aea10100292501008c252000ad25ffff6b25f7ff6015000000000300292548020825ffff4a25efff4015000000003a00083c0541099105002015000000003000043c50d784341b8d0e08000000001300043c504884341b8d0e08000000003a00083c104200a11300043ce00e84341000a5df6857050c000000001800bfdf0800e0032000bd273a00083c104200a19f00083c8097099101000a2407002a110000000003000a2404002a110000000005000a241b002a15000000009c00083c50db08253a00093c0042293502000a2403000b2428000c255c010d2500008e9100002ea10000ae9103002ea10100292501008c252000ad25ffff6b25f7ff6015000000000300292548020825ffff4a25efff4015000000003a00083c01000924104209a1e0ffbd271000bfffd6350c0800000000"
+    },
+    {
+      "id": "VS-strings",
+      "offset": 2518829312,
+      "beforeHash": "24045c10c12a89f4c11e3b88ea34558fcdf926a8c1008cd08cc33bc71407c774",
+      "hex": "52454d41544348000000000000000000000000004c45414445522053454c454354000000000000004d454d4245522053454c454354000000000000004d41494e204d454e55000000000000000000000031502d424541542042592025750000000000000032502d42454154204259202575000000000000004f524445522053454c4543540000000000000000"
+    },
+    {
+      "id": "VS-init",
+      "offset": 2516445688,
+      "beforeHash": "eed13ce300edb90f68d12bc5e166d6eb6ea6cc9f6b57008ffa201081c967b715",
+      "hex": "008c0e0c"
+    },
+    {
+      "id": "VS-frame",
+      "offset": 2516446488,
+      "beforeHash": "8ef212031eb9df055a8e294d8471fee959e0c907028063841fa2c3eff1b68b5a",
+      "hex": "068c0e08"
+    },
+    {
+      "id": "VS-transition",
+      "offset": 2516706908,
+      "beforeHash": "376dea349dced61d0f0acaffc6509e4aee8ef30c64d98fac58366d2b9d91559d",
+      "hex": "df8c0e0c2120200200000000000000000000000000000000"
+    },
+    {
+      "id": "VS-selection-snapshot",
+      "offset": 2518212688,
+      "beforeHash": "8ae8150fa129b4ae9eb4b392c562d7d3959d871e4c31480288e6aaf7de759240",
+      "hex": "218d0e0800000000"
+    }
+  ],
+  "characterFiles": [
+    {
+      "file": "DATA/PLA2/002E.UNI",
+      "beforeHash": "5ef1160b357e1b343dd2801032127ba4a5ad706c6eaef309cfd044857b6dc5d3",
+      "afterHash": "d6b5b837d8994649d5a679188e3f99d3ba6e59e0ea5f6ca1b7d38407672963ca",
+      "matchesPrior19fix": true,
+      "nonTargetMotionSlotsPreserved": 1021
+    },
+    {
+      "file": "DATA/PLA2/002C.UNI",
+      "beforeHash": "923278ef9bc489ae11742a486c4d86876d686d55973f5e7ba0f3aab7463211bc",
+      "afterHash": "81cb56146b52d16cae18485d346b632f004465c7e950597f0fdba89237a518f8",
+      "matchesPrior19fix": true,
+      "nonTargetMotionSlotsPreserved": 1021
+    },
+    {
+      "file": "DATA/PLA2/002A.UNI",
+      "beforeHash": "da0371d96eaa17fb21e6f118b73fee620c4b942909af753ba8e29a54b5f2cd4a",
+      "afterHash": "680a027b4c8a9252433b618d42a651e754d5fa6112108ae74f58ebfd843ce260",
+      "matchesPrior19fix": true,
+      "nonTargetMotionSlotsPreserved": 1018
+    },
+    {
+      "file": "DATA/PLA2/002F.UNI",
+      "beforeHash": "18203bb145ca42025b8f972321c836b29582ce8298d525306d1a0ef047866416",
+      "afterHash": "5b4354f7576fa3e43ed03fb942c6035f57e148ae9e124f060de20f85f7299a84",
+      "matchesPrior19fix": true,
+      "nonTargetMotionSlotsPreserved": 1020
+    },
+    {
+      "file": "DATA/PLA2/0029.UNI",
+      "beforeHash": "6fa65b59fa3111420a680cc592063670166b730ac85d59117a71f88d4d39d3ee",
+      "afterHash": "d77725d45d63bf30b1f48f9681917f87692b6e69ff8f01cecce39d4e4b0d0892",
+      "matchesPrior19fix": true,
+      "nonTargetMotionSlotsPreserved": 1023
+    },
+    {
+      "file": "DATA/PLA2/002D.UNI",
+      "beforeHash": "8f6847bed6e9c44b9bc8db36de9d493a2b0ba19cc3a1e4ae1ed636a5e82e38ff",
+      "afterHash": "62b14548b028b8e5b4dc408e6082186f2fab21be7d007a827da814dad19d1289",
+      "matchesPrior19fix": true,
+      "nonTargetMotionSlotsPreserved": 1023
+    },
+    {
+      "file": "DATA/PLA2/002B.UNI",
+      "beforeHash": "d5397a67c7a0ff21d2b4545900fa49db544dad54e93484985d4ffb59a2440c80",
+      "afterHash": "26080dd04d2f29da19ab0c9dac7d5f93ab47a70baa68f2edf703915992aba02c",
+      "matchesPrior19fix": true,
+      "nonTargetMotionSlotsPreserved": 1023
+    }
+  ],
+  "provenance": {
+    "characterChanges": "project19 existing manifests",
+    "menu": "project VS menu UI; new original-JP experimental adapter",
+    "MGECodeIncluded": false
+  }
+}
