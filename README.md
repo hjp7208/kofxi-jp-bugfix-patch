@@ -12,7 +12,7 @@ A character bugfix and VS rematch menu patch for the Japanese PS2 version of *TH
 - 19 confirmed bug fixes related to PS2 additional characters.
 - A post-match menu for rematches, order/leader selection, member selection and returning to the main menu.
 - Original Japanese visuals and startup credits preserved.
-- No full MGE patch, quick-rematch shortcut, INPUT/practice extras, theme, additional logo or online functionality.
+- No quick-rematch shortcut, INPUT/practice extras, theme, additional logo or online functionality.
 
 This is not a balance patch that arbitrarily changes character performance. Bugs already present in the arcade version were not targeted.
 
@@ -88,7 +88,7 @@ Both files are 2,540,208,128 bytes. Compare the output hash yourself after apply
 
 The 19 applied changes and allowed differences were checked. Selected character behavior, wake-up guards, representative movement/attack actions, guard/hit behavior, normal tags and recovery were checked in official PCSX2. User observations and auxiliary execution checks are distinguished by their respective scope. This is not a claim of exhaustive validation of the full roster, all inputs/frames or online play.
 
-See [VALIDATION.md](VALIDATION.md) for coverage and [NOTICE.md](NOTICE.md) for code, reference, tool and license attribution. MGE reference/build-tool contributions are distinguished from the excluded MGE game-feature code. No new blanket license is assigned to independently written files.
+See [VALIDATION.md](VALIDATION.md) for coverage and [NOTICE.md](NOTICE.md) for provenance and rights boundaries. Project-owned code, patch implementations and documentation are licensed under the [MIT License](LICENSE), Copyright (c) 2026 hjp7208. This grant does not cover SNK game materials or grant rights to third-party tools or other third-party material.
 
 KOF XI and the original game materials belong to SNK. This is an unofficial fan project. The game, BIOS, complete ISO, extracted assets, emulator and save files are not distributed.
 
@@ -102,7 +102,7 @@ PS2 日本版『THE KING OF FIGHTERS XI』向けのキャラクターバグ修�
 - PS2 追加キャラクターに関する、確認済みのバグ修正 19 件。
 - 対戦終了後の再戦、順番・リーダー選択、メンバー選択、メインメニューへの復帰。
 - 日本版オリジナルの画面と起動時クレジットを維持。
-- MGE 全体パッチ、クイックリマッチのショートカット、INPUT・プラクティス追加機能、テーマ、追加ロゴ、オンライン機能は含みません。
+- クイックリマッチのショートカット、INPUT・プラクティス追加機能、テーマ、追加ロゴ、オンライン機能は含みません。
 
 キャラクター性能を任意に調整するバランスパッチではありません。アーケード版にもともと存在するバグは修正対象としていません。
 
@@ -178,7 +178,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath 'D:\Games\KOFXI-JP-Bugfix.iso'
 
 適用 19 件と許可された変更範囲を検査しました。選定したキャラクター動作、起き上がりガード、代表的な移動・攻撃動作、ガード・被弾、通常交代とその後の復帰を公式 PCSX2 で確認しています。ユーザーの観測と補助的な実行検証はそれぞれの範囲を区別しています。全キャラクター・全入力やフレーム・オンライン対戦の完全な検証を主張するものではありません。
 
-詳細は [VALIDATION.md](VALIDATION.md)、コード・参考資料・ツールの出典とライセンス記録は [NOTICE.md](NOTICE.md) を参照してください。MGE の参考資料・ビルドツールの貢献と、今回除外した MGE ゲーム機能コードは区別して記録しています。独立作成ファイルに新たな包括ライセンスを任意に付与していません。
+検証範囲は [VALIDATION.md](VALIDATION.md)、出典と権利範囲は [NOTICE.md](NOTICE.md) を参照してください。プロジェクトが権利を有するコード・パッチ実装・文書には [MIT License](LICENSE)（Copyright (c) 2026 hjp7208）を適用します。この許諾は SNK のゲーム資料を対象とせず、第三者のツールやその他の第三者資料の権利を付与するものではありません。
 
 KOF XI と原作のゲーム資料の権利は SNK に帰属します。非公式ファンプロジェクトであり、ゲーム・BIOS・完成 ISO・抽出アセット・エミュレーター・セーブファイルは配布しません。
 
@@ -193,7 +193,7 @@ KOF XI と原作のゲーム資料の権利は SNK に帰属します。非公�
 - PS2 추가 캐릭터와 관련된 확정 버그 수정 19건.
 - 대전 종료 후 재대전·순서/리더 선택·멤버 선택·메인 메뉴 복귀 메뉴.
 - 일본판 원본 화면과 시작 크레딧 유지.
-- MGE 전체 패치·퀵리매치·INPUT/연습 추가 기능·테마·추가 로고·온라인 기능은 포함하지 않습니다.
+- 퀵리매치·INPUT/연습 추가 기능·테마·추가 로고·온라인 기능은 포함하지 않습니다.
 
 이 패치는 캐릭터 성능을 임의로 조정하는 밸런스 패치가 아닙니다. 아케이드판에 원래 존재하던 버그는 수정 대상으로 삼지 않았습니다.
 
@@ -269,6 +269,6 @@ Get-FileHash -Algorithm SHA256 -LiteralPath 'D:\Games\KOFXI-JP-Bugfix.iso'
 
 적용 19건과 허용 변경을 검사했으며, 선정한 캐릭터 동작·기상 가드·대표 이동/공격 행동·가드/피격·일반 태그와 복귀를 공식 PCSX2에서 확인했습니다. 사용자 관측과 보조 실행 검증은 각각의 범위로 구분합니다. 전 로스터·모든 입력/프레임·온라인 대전의 완전한 검증을 주장하지 않습니다.
 
-상세 검증 범위는 [VALIDATION.md](VALIDATION.md), 코드·참고자료·도구의 출처 및 라이선스 기록은 [NOTICE.md](NOTICE.md)를 확인하세요. MGE 참고/빌드 도구의 기여와 이번에 제외한 MGE 게임 기능 코드를 구분해 기록합니다. 독립 작성 파일에 임의의 새 포괄 라이선스를 부여하지 않습니다.
+상세 검증 범위는 [VALIDATION.md](VALIDATION.md), 출처와 권리 범위는 [NOTICE.md](NOTICE.md)를 확인하세요. 프로젝트가 권리를 보유한 코드·패치 구현·문서는 [MIT License](LICENSE), Copyright (c) 2026 hjp7208로 제공합니다. 이 허락은 SNK 게임 자료에 적용되지 않으며 타사 도구나 기타 제3자 자료의 권리를 부여하지 않습니다.
 
 KOF XI와 원본 게임 자료의 권리는 SNK에 있습니다. 비공식 팬 프로젝트이며 게임·BIOS·완성 ISO·추출 자산·에뮬레이터·세이브 파일은 배포하지 않습니다.
