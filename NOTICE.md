@@ -20,3 +20,5 @@ Node.js (optional CLI path) and PCSX2 are external software, not bundled softwar
 THE KING OF FIGHTERS XI and its original data, graphics and music belong to SNK. This is an unofficial fan project, not affiliated with SNK. No game, BIOS, complete ISO, extracted game assets, emulator or save files are distributed. The project MIT license grants no rights to those materials.
 
 See [VALIDATION.md](VALIDATION.md) for the existing verification scope and limitations. The current release updates the REMATCH transition and adds a Windows Forms patcher built from the project source.
+
+The order-music fade uses a short routine copied locally from the verified original disc and modified during application. The distribution describes that transformation and contains no music recording.

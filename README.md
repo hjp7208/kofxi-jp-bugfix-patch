@@ -5,7 +5,7 @@
 <a id="english"></a>
 ## English
 
-Mutual REMATCH enters the original post-order-confirmation sequence. Previous teams, leaders, order, wins and all 19 fixes are retained. Offline checks passed. The actual REMATCH screen, transition time and online compatibility remain untested.
+Mutual REMATCH restores the order-completion music. The fade keeps its original pace through the order animation, then speeds up while the next match is being prepared. In two comparisons using the same Arcade VS save and inputs in PCSX2 2.4.0, preparation finished 0.49–0.63 seconds sooner than with the restored music and original fade. The timing bounds for the first visible NEXT STAGE overlapped. Null audio left listening quality unverified. If the music request is rejected or the shared stream changes during the wait, another track could fade faster. Neither candidate replay reproduced this.
 
 A character bugfix and VS rematch menu patch for the Japanese PS2 version of *THE KING OF FIGHTERS XI*. Only patch files are distributed; apply them to an original ISO you own.
 
@@ -65,7 +65,7 @@ An unlock save is not included either. Character availability depends on your ga
 
 ### Applying the patch
 
-1. Download and extract `KOFXI-JP-Bugfix-Patch.zip` from [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/rematch-order-update).
+1. Download and extract `KOFXI-JP-Bugfix-Patch.zip` from [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/rematch-order-bgm).
 2. Back up your original ISO. Use the unpatched original matching the fingerprint below. Do not pass CHD or 7z files directly to the installer.
 Windows (.NET Framework 4.8): open Apply-Patch.exe, select the original ISO and an unused output path, then click Apply. Progress reaches 100% after final verification. Node.js is needed only for the alternative command below.
 
@@ -79,7 +79,7 @@ Input and output must be different files. Existing output, temporary output file
 | File | SHA-256 |
 | --- | --- |
 | Original input | `3c8b0d6e986815a747755b8fac0b33c05244b66a6aec6c6f9a0e4c6eb8b0883b` |
-| Patched output | `92565080c97b9f5bc8458dc69f9e77bd96fecdc0dba9f8d32590acb9d4d68adf` |
+| Patched output | `f2bc563a3bb61aeda700b0eebdb5b9a6885b28f35944bd501b9d8ec294d1ac96` |
 
 Both files are 2,540,208,128 bytes. Both patchers verify the output SHA-256 automatically.
 
@@ -96,7 +96,7 @@ KOF XI and the original game materials belong to SNK. This is an unofficial fan 
 <a id="japanese"></a>
 ## 日本語
 
-両者が REMATCH を確定すると、元のオーダー確定直後の処理に進みます。両チーム、リーダー、順番、勝数と既存の19件の修正を維持します。静的検証済みです。実際の再戦画面、遷移時間、オンライン互換性は未検証です。
+両者が REMATCH を確定すると、オーダー完了時の BGM が流れます。完了演出中は元の速さでフェードし、次の試合の準備待ちに入るとフェードが速くなります。PCSX2 2.4.0 で同じ Arcade VS のセーブと入力を使った2組の比較では、BGM 復元後の従来のフェードより準備完了が 0.49～0.63 秒早まりました。NEXT STAGE の初表示時刻の推定範囲は重なっており、表示の短縮量は未確定です。Null オーディオのため実際の聞こえ方は未確認です。曲の要求が拒否された場合や待機中に共有ストリームが切り替わった場合は、別の曲のフェードが速まる可能性があります。候補版の2回の再生では再現していません。
 
 PS2 日本版『THE KING OF FIGHTERS XI』向けのキャラクターバグ修正・VS 再戦メニューパッチです。配布するのは**パッチファイルのみ**です。ご自身が所有する未改変の ISO に適用してください。
 
@@ -156,7 +156,7 @@ PS2 日本版『THE KING OF FIGHTERS XI』向けのキャラクターバグ修�
 
 ### 適用方法
 
-1. [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/rematch-order-update) から `KOFXI-JP-Bugfix-Patch.zip` をダウンロードして展開します。
+1. [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/rematch-order-bgm) から `KOFXI-JP-Bugfix-Patch.zip` をダウンロードして展開します。
 2. 元の ISO をバックアップします。他のパッチを適用していない、下記ハッシュと一致する原本を使用してください。CHD・7z を直接入力しないでください。
 Windows (.NET Framework 4.8) では Apply-Patch.exe で原本 ISO と新しい出力先を選び、Apply を押してください。最終検証後に進捗が100%になります。Node.js は以下のコマンドを使う場合のみ必要です。
 
@@ -170,7 +170,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath 'D:\Games\KOFXI-JP-Bugfix.iso'
 | 区分 | SHA-256 |
 | --- | --- |
 | 原本入力 | `3c8b0d6e986815a747755b8fac0b33c05244b66a6aec6c6f9a0e4c6eb8b0883b` |
-| パッチ適用後 | `92565080c97b9f5bc8458dc69f9e77bd96fecdc0dba9f8d32590acb9d4d68adf` |
+| パッチ適用後 | `f2bc563a3bb61aeda700b0eebdb5b9a6885b28f35944bd501b9d8ec294d1ac96` |
 
 両ファイルは各 2,540,208,128 バイトです。どちらの適用方法でも出力 SHA-256 を自動照合します。
 
@@ -188,7 +188,7 @@ KOF XI と原作のゲーム資料の権利は SNK に帰属します。非公�
 <a id="korean"></a>
 ## 한국어
 
-양측이 REMATCH를 확정하면 원본 오더 확정 직후 처리로 이어집니다. 이전 팀·리더·순서·승수와 기존 19건을 유지합니다. 정적 검증을 통과했으며 실제 REMATCH 화면, 전환 시간과 온라인 호환성은 미검증입니다.
+양측이 REMATCH를 확정하면 오더 완료 BGM이 재생됩니다. 완료 연출 동안 원래 속도로 음량을 줄이고 다음 경기 준비를 기다리는 구간에서 페이드가 빨라집니다. PCSX2 2.4.0에서 같은 Arcade VS 저장본과 입력으로 두 번 비교한 결과, 음악을 복원하고 기존 페이드를 사용한 빌드보다 경기 준비가 0.49~0.63초 빨리 끝났습니다. NEXT STAGE 첫 표시의 추정 범위는 겹쳐 정확한 표시 단축량은 미확정입니다. Null 오디오를 사용해 실제 청취 품질도 미검증입니다. 음악 요청이 거부되거나 대기 중 공유 스트림이 바뀌면 다른 곡의 페이드가 빨라질 수 있습니다. 후보 재생 두 번에서는 이 현상이 관측되지 않았습니다.
 
 『THE KING OF FIGHTERS XI』 PS2 일본판용 캐릭터 버그 수정 및 VS 재대전 메뉴 패치입니다. 사용자가 보유한 원본 ISO에 적용하는 **패치 파일만** 제공합니다.
 
@@ -248,7 +248,7 @@ KOF XI と原作のゲーム資料の権利は SNK に帰属します。非公�
 
 ### 적용 방법
 
-1. [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/rematch-order-update)에서 `KOFXI-JP-Bugfix-Patch.zip`을 내려받아 압축을 풉니다.
+1. [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/rematch-order-bgm)에서 `KOFXI-JP-Bugfix-Patch.zip`을 내려받아 압축을 풉니다.
 2. 원본 ISO를 백업합니다. 다른 패치가 적용된 파일이 아닌 아래 지문의 원본을 사용합니다. CHD·7z를 적용기에 직접 입력하지 않습니다.
 Windows(.NET Framework 4.8)에서는 Apply-Patch.exe를 열어 원본 ISO와 새 출력 경로를 선택하고 Apply를 누르세요. 최종 검증 후 진행률이 100%가 됩니다. 아래 명령을 사용할 때만 Node.js가 필요합니다.
 
@@ -262,7 +262,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath 'D:\Games\KOFXI-JP-Bugfix.iso'
 | 구분 | SHA-256 |
 | --- | --- |
 | 원본 입력 | `3c8b0d6e986815a747755b8fac0b33c05244b66a6aec6c6f9a0e4c6eb8b0883b` |
-| 패치 출력 | `92565080c97b9f5bc8458dc69f9e77bd96fecdc0dba9f8d32590acb9d4d68adf` |
+| 패치 출력 | `f2bc563a3bb61aeda700b0eebdb5b9a6885b28f35944bd501b9d8ec294d1ac96` |
 
 두 파일은 각각 2,540,208,128바이트입니다. 두 적용기 모두 출력 SHA-256을 자동 대조합니다.
 

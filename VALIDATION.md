@@ -1,6 +1,8 @@
-# Current REMATCH release
+# REMATCH order BGM verification
 
-Patch application and offline routing checks cover the current image. The gameplay observations below concern the previous release.
+Mutual REMATCH restores the order-completion music. The fade keeps its original pace through the order animation, then speeds up while the next match is being prepared. In two comparisons using the same Arcade VS save and inputs in PCSX2 2.4.0, preparation finished 0.49–0.63 seconds sooner than with the restored music and original fade. The timing bounds for the first visible NEXT STAGE overlapped. Null audio left listening quality unverified. If the music request is rejected or the shared stream changes during the wait, another track could fade faster. Neither candidate replay reproduced this.
+
+The measured preparation gains were 494–618 ms and 503–628 ms in opposite test orders. General SELECT, other stages, continuous rematches and online play were outside this comparison.
 
 # 검증 범위 — r1 내용 지문 기준
 

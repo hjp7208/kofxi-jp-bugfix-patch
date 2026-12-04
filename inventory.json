@@ -1,50 +1,50 @@
 {
-  "scope": "All user ZIP entries except inventory.json",
-  "files": [
-    {
-      "path": "Apply-Patch.exe",
-      "size": 19456,
-      "sha256": "788154324bd0421cdb5ea3db53e038044922c2647e11dde63a4ac72e934ce189"
-    },
-    {
-      "path": "Apply-Patch.exe.config",
-      "size": 158,
-      "sha256": "4f088a62297160c870faa3e293327f2641a47a8ec4f28cda527230e516a4f187"
-    },
-    {
-      "path": "apply.cjs",
-      "size": 3781,
-      "sha256": "68ca504205eaac15b95a87aee6d62a57a744ac5227b8be91172b90f48ce30c80"
-    },
-    {
-      "path": "CHANGELOG.md",
-      "size": 1647,
-      "sha256": "d7c358e4fd78213762d0c36963d9228a58c15a1ae03d4eac9b158459875fb960"
-    },
-    {
-      "path": "LICENSE",
-      "size": 1064,
-      "sha256": "17c89cc53ced8e2fa7be762e1d98990e182975ab2e66ba1fd7b42aa8536c2e1b"
-    },
-    {
-      "path": "NOTICE.md",
-      "size": 2687,
-      "sha256": "4b257c0ad90064e1ebb73e6e5632b6d4cd5224a2b62703cc7a496a97e72513e7"
-    },
-    {
-      "path": "patch.json",
-      "size": 35054,
-      "sha256": "f5794c79dbef46bc2d694ac4d78c52dc243e3becd745973a8ad7169f1145f1cb"
-    },
-    {
-      "path": "README.md",
-      "size": 20350,
-      "sha256": "9ef9f911a67c888bb262d023656fef036421371e5f3a805ca1db4db8243043a9"
-    },
-    {
-      "path": "VALIDATION.md",
-      "size": 3199,
-      "sha256": "71b6d446f26805c931bd9c230f6eec4edee535b644b8f95e91e560296e83cdcf"
-    }
-  ]
+    "scope":  "All user ZIP entries except inventory.json",
+    "files":  [
+                  {
+                      "path":  "Apply-Patch.exe",
+                      "size":  19456,
+                      "sha256":  "34608179dd9ec962ebf7aea47e42125a930cab7dd6b51c717265c69b8c87d94f"
+                  },
+                  {
+                      "path":  "Apply-Patch.exe.config",
+                      "size":  158,
+                      "sha256":  "4f088a62297160c870faa3e293327f2641a47a8ec4f28cda527230e516a4f187"
+                  },
+                  {
+                      "path":  "apply.cjs",
+                      "size":  3781,
+                      "sha256":  "3633349a4b1e39ae48cc9eddb7480c17fd23f3730b1c4f421e8721f0e1e7c39f"
+                  },
+                  {
+                      "path":  "CHANGELOG.md",
+                      "size":  4158,
+                      "sha256":  "b114f03c2877505cf7f7a3a15d98a01285213ef709a9e5fd99ba7a477314279c"
+                  },
+                  {
+                      "path":  "LICENSE",
+                      "size":  1064,
+                      "sha256":  "17c89cc53ced8e2fa7be762e1d98990e182975ab2e66ba1fd7b42aa8536c2e1b"
+                  },
+                  {
+                      "path":  "NOTICE.md",
+                      "size":  2892,
+                      "sha256":  "e9d7f1875e7a5fb73de02680bb8b8f48eb04f3789daeb7acd80374648f92b6c4"
+                  },
+                  {
+                      "path":  "patch.json",
+                      "size":  36499,
+                      "sha256":  "ba49b0f5abfb81fee3a18a1ac7953bc6fa9969c7fa9b8b0295132400f51d7b2f"
+                  },
+                  {
+                      "path":  "README.md",
+                      "size":  21715,
+                      "sha256":  "d2a31ecb84670e12597216d4b60da8cc9a6817ee9a465199f25c5bd4fe1f3e74"
+                  },
+                  {
+                      "path":  "VALIDATION.md",
+                      "size":  3873,
+                      "sha256":  "8ba6cf15dbec6fc7ad06b753afe75766f1b43e9ef3eb11b1f850d8256bc00693"
+                  }
+              ]
 }

@@ -37,7 +37,7 @@ for(let pos=0;pos<spec.inputSize;pos+=4<<20){
 }
 assert.equal(inHash.digest('hex'),spec.inputHash);assert.equal(fs.fstatSync(dst).size,spec.inputSize);
 fs.closeSync(src);fs.closeSync(dst);
-const outputHash=outHash.digest('hex');assert.equal(outputHash,spec.outputHash);assert.equal(outputHash,'92565080c97b9f5bc8458dc69f9e77bd96fecdc0dba9f8d32590acb9d4d68adf');
+const outputHash=outHash.digest('hex');assert.equal(outputHash,spec.outputHash);assert.equal(outputHash,'f2bc563a3bb61aeda700b0eebdb5b9a6885b28f35944bd501b9d8ec294d1ac96');
 assert.equal(hash(srcPath),spec.inputHash,'Original changed during build');assert.equal(hash(temp),outputHash,'Output reread mismatch');
 const result={inputHash:spec.inputHash,outputHash,bytesCompared:compared,changedBytes:changed,operations:changes.length,ids:spec.ids,gameExecuted:false,fullAllowlistPassed:true,outputReread:true,originalPreserved:true};
 fs.renameSync(temp,out);console.log(JSON.stringify(result));

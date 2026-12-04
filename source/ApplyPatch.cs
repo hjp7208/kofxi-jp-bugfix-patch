@@ -14,7 +14,7 @@ using System.Runtime.Versioning;
 
 internal static class Engine {
     internal const string InputHash="3c8b0d6e986815a747755b8fac0b33c05244b66a6aec6c6f9a0e4c6eb8b0883b";
-    internal const string OutputHash="92565080c97b9f5bc8458dc69f9e77bd96fecdc0dba9f8d32590acb9d4d68adf";
+    internal const string OutputHash="f2bc563a3bb61aeda700b0eebdb5b9a6885b28f35944bd501b9d8ec294d1ac96";
     const long IsoSize=2540208128L;
     sealed class Change { internal string Id; internal long Offset; internal byte[] Data; }
     internal static void Require(bool condition,string message) { if(!condition) throw new InvalidDataException(message); }
@@ -72,7 +72,7 @@ internal static class Engine {
                 foreach(var c in changes) Require(offset+data.Length<=c.Offset||offset>=c.Offset+c.Data.Length,"Overlapping patch records.");
                 changes.Add(new Change{Id=S(op,"id"),Offset=offset,Data=data});
             }
-            Require(changes.Count==73,"Unexpected operation count.");
+            Require(changes.Count==76,"Unexpected operation count.");
             progress(16,"Writing separate temporary ISO...");
             long compared=0,changed=0;
             using(var dst=new FileStream(temp,FileMode.CreateNew,FileAccess.ReadWrite,FileShare.None,4*1024*1024)) {
