@@ -5,8 +5,6 @@
 <a id="english"></a>
 ## English
 
-Mutual REMATCH restores the order-completion music. The fade keeps its original pace through the order animation, then speeds up while the next match is being prepared. In two comparisons using the same Arcade VS save and inputs in PCSX2 2.4.0, preparation finished 0.49–0.63 seconds sooner than with the restored music and original fade. The timing bounds for the first visible NEXT STAGE overlapped. Null audio left listening quality unverified. If the music request is rejected or the shared stream changes during the wait, another track could fade faster. Neither candidate replay reproduced this.
-
 A character bugfix and VS rematch menu patch for the Japanese PS2 version of *THE KING OF FIGHTERS XI*. Only patch files are distributed; apply them to an original ISO you own.
 
 ### Features
@@ -95,8 +93,6 @@ KOF XI and the original game materials belong to SNK. This is an unofficial fan 
 
 <a id="japanese"></a>
 ## 日本語
-
-両者が REMATCH を確定すると、オーダー完了時の BGM が流れます。完了演出中は元の速さでフェードし、次の試合の準備待ちに入るとフェードが速くなります。PCSX2 2.4.0 で同じ Arcade VS のセーブと入力を使った2組の比較では、BGM 復元後の従来のフェードより準備完了が 0.49～0.63 秒早まりました。NEXT STAGE の初表示時刻の推定範囲は重なっており、表示の短縮量は未確定です。Null オーディオのため実際の聞こえ方は未確認です。曲の要求が拒否された場合や待機中に共有ストリームが切り替わった場合は、別の曲のフェードが速まる可能性があります。候補版の2回の再生では再現していません。
 
 PS2 日本版『THE KING OF FIGHTERS XI』向けのキャラクターバグ修正・VS 再戦メニューパッチです。配布するのは**パッチファイルのみ**です。ご自身が所有する未改変の ISO に適用してください。
 
@@ -187,8 +183,6 @@ KOF XI と原作のゲーム資料の権利は SNK に帰属します。非公�
 
 <a id="korean"></a>
 ## 한국어
-
-양측이 REMATCH를 확정하면 오더 완료 BGM이 재생됩니다. 완료 연출 동안 원래 속도로 음량을 줄이고 다음 경기 준비를 기다리는 구간에서 페이드가 빨라집니다. PCSX2 2.4.0에서 같은 Arcade VS 저장본과 입력으로 두 번 비교한 결과, 음악을 복원하고 기존 페이드를 사용한 빌드보다 경기 준비가 0.49~0.63초 빨리 끝났습니다. NEXT STAGE 첫 표시의 추정 범위는 겹쳐 정확한 표시 단축량은 미확정입니다. Null 오디오를 사용해 실제 청취 품질도 미검증입니다. 음악 요청이 거부되거나 대기 중 공유 스트림이 바뀌면 다른 곡의 페이드가 빨라질 수 있습니다. 후보 재생 두 번에서는 이 현상이 관측되지 않았습니다.
 
 『THE KING OF FIGHTERS XI』 PS2 일본판용 캐릭터 버그 수정 및 VS 재대전 메뉴 패치입니다. 사용자가 보유한 원본 ISO에 적용하는 **패치 파일만** 제공합니다.
 
