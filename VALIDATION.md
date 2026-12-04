@@ -1,3 +1,7 @@
+# Current REMATCH release
+
+Patch application and offline routing checks cover the current image. The gameplay observations below concern the previous release.
+
 # 검증 범위 — r1 내용 지문 기준
 
 ## 빌드·정적 근거 (기존 결과 재사용)

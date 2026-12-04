@@ -5,6 +5,8 @@
 <a id="english"></a>
 ## English
 
+Mutual REMATCH enters the original post-order-confirmation sequence. Previous teams, leaders, order, wins and all 19 fixes are retained. Offline checks passed. The actual REMATCH screen, transition time and online compatibility remain untested.
+
 A character bugfix and VS rematch menu patch for the Japanese PS2 version of *THE KING OF FIGHTERS XI*. Only patch files are distributed; apply them to an original ISO you own.
 
 ### Features
@@ -57,30 +59,29 @@ Menu transitions and win-count retention were confirmed through user gameplay. T
 ### Requirements
 
 - An original Japanese SLPS-25660 / VER1.03 ISO you own.
-- Node.js with the `node` command available. The installer uses built-in modules only; no separate npm installation is needed.
 - Enough space for a separate new ISO and an environment capable of running PS2 games. The game, BIOS and PCSX2 are not included.
 
 An unlock save is not included either. Character availability depends on your game progress and system save.
 
 ### Applying the patch
 
-1. Download and extract `KOFXI-JP-Bugfix-Patch.zip` from [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/initial-release).
+1. Download and extract `KOFXI-JP-Bugfix-Patch.zip` from [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/rematch-order-update).
 2. Back up your original ISO. Use the unpatched original matching the fingerprint below. Do not pass CHD or 7z files directly to the installer.
-3. Open PowerShell in the extracted folder and run the following, replacing the paths with your original ISO and a new output path.
+Windows (.NET Framework 4.8): open Apply-Patch.exe, select the original ISO and an unused output path, then click Apply. Progress reaches 100% after final verification. Node.js is needed only for the alternative command below.
 
 ```powershell
 node .\apply.cjs 'D:\Games\KOFXI-original-JP.iso' 'D:\Games\KOFXI-JP-Bugfix.iso'
 Get-FileHash -Algorithm SHA256 -LiteralPath 'D:\Games\KOFXI-JP-Bugfix.iso'
 ```
 
-Input and output must be different files. Existing output, temporary output or log files cause the installer to refuse the operation; choose an unused output path. Do not overwrite the original or existing saved data.
+Input and output must be different files. Existing output, temporary output files cause the installer to refuse the operation; choose an unused output path. Do not overwrite the original or existing saved data.
 
 | File | SHA-256 |
 | --- | --- |
 | Original input | `3c8b0d6e986815a747755b8fac0b33c05244b66a6aec6c6f9a0e4c6eb8b0883b` |
-| Patched output | `cbb66a9158d20ce844e469e14610b268c9f90abe22e2a4198515b9f904db83fe` |
+| Patched output | `92565080c97b9f5bc8458dc69f9e77bd96fecdc0dba9f8d32590acb9d4d68adf` |
 
-Both files are 2,540,208,128 bytes. Compare the output hash yourself after applying the patch. The frozen specification has no `outputHash` field, so automatic checks do not replace comparison against this expected final fingerprint. Do not use an output with a different hash as the verified patched image.
+Both files are 2,540,208,128 bytes. Both patchers verify the output SHA-256 automatically.
 
 4. Run the output ISO in PCSX2. The verified environment is official PCSX2 2.4.0 on Windows. To use a system save, connect a memory card containing the Japanese save and confirm that the game actually finishes loading it.
 
@@ -94,6 +95,8 @@ KOF XI and the original game materials belong to SNK. This is an unofficial fan 
 
 <a id="japanese"></a>
 ## 日本語
+
+両者が REMATCH を確定すると、元のオーダー確定直後の処理に進みます。両チーム、リーダー、順番、勝数と既存の19件の修正を維持します。静的検証済みです。実際の再戦画面、遷移時間、オンライン互換性は未検証です。
 
 PS2 日本版『THE KING OF FIGHTERS XI』向けのキャラクターバグ修正・VS 再戦メニューパッチです。配布するのは**パッチファイルのみ**です。ご自身が所有する未改変の ISO に適用してください。
 
@@ -147,30 +150,29 @@ PS2 日本版『THE KING OF FIGHTERS XI』向けのキャラクターバグ修�
 ### 必要なもの
 
 - ご自身が所有する日本版 SLPS-25660 / VER1.03 の未改変 ISO。
-- `node` コマンドを実行できる Node.js 環境。適用ツールは組み込みモジュールのみを使用し、別途 npm インストールは不要です。
 - 別の新規 ISO を作成する空き容量と PS2 ゲームを実行できる環境。ゲーム・BIOS・PCSX2 は同梱しません。
 
 キャラクター解禁セーブも同梱しません。選択可能なキャラクターは、ご自身のゲーム進行とシステムセーブに従います。
 
 ### 適用方法
 
-1. [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/initial-release) から `KOFXI-JP-Bugfix-Patch.zip` をダウンロードして展開します。
+1. [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/rematch-order-update) から `KOFXI-JP-Bugfix-Patch.zip` をダウンロードして展開します。
 2. 元の ISO をバックアップします。他のパッチを適用していない、下記ハッシュと一致する原本を使用してください。CHD・7z を直接入力しないでください。
-3. 展開先のフォルダーで PowerShell を開き、次のコマンドを実行します。パスはご自身の原本と新しい出力先に置き換えてください。
+Windows (.NET Framework 4.8) では Apply-Patch.exe で原本 ISO と新しい出力先を選び、Apply を押してください。最終検証後に進捗が100%になります。Node.js は以下のコマンドを使う場合のみ必要です。
 
 ```powershell
 node .\apply.cjs 'D:\Games\KOFXI-original-JP.iso' 'D:\Games\KOFXI-JP-Bugfix.iso'
 Get-FileHash -Algorithm SHA256 -LiteralPath 'D:\Games\KOFXI-JP-Bugfix.iso'
 ```
 
-入力と出力は別ファイルにしてください。出力、一時出力、記録ファイルがすでにある場合は処理を拒否するため、未使用の出力先を指定してください。原本や既存の保存データを上書きしないでください。
+入力と出力は別ファイルにしてください。出力、一時出力がすでにある場合は処理を拒否するため、未使用の出力先を指定してください。原本や既存の保存データを上書きしないでください。
 
 | 区分 | SHA-256 |
 | --- | --- |
 | 原本入力 | `3c8b0d6e986815a747755b8fac0b33c05244b66a6aec6c6f9a0e4c6eb8b0883b` |
-| パッチ適用後 | `cbb66a9158d20ce844e469e14610b268c9f90abe22e2a4198515b9f904db83fe` |
+| パッチ適用後 | `92565080c97b9f5bc8458dc69f9e77bd96fecdc0dba9f8d32590acb9d4d68adf` |
 
-入力と出力はそれぞれ 2,540,208,128 バイトです。適用後に出力ハッシュをご自身で照合してください。固定された仕様には `outputHash` フィールドがないため、自動検査だけでは上記の最終ハッシュとの照合を代替できません。ハッシュが異なる出力は、検証済みパッチ適用済みイメージとして使用しないでください。
+両ファイルは各 2,540,208,128 バイトです。どちらの適用方法でも出力 SHA-256 を自動照合します。
 
 4. 出力 ISO を PCSX2 で起動します。検証環境は公式 PCSX2 2.4.0 / Windows です。システムセーブを使う場合は、日本版セーブを含むメモリーカードを接続し、ゲーム内で実際にロードが完了したことを確認してください。
 
@@ -185,6 +187,8 @@ KOF XI と原作のゲーム資料の権利は SNK に帰属します。非公�
 
 <a id="korean"></a>
 ## 한국어
+
+양측이 REMATCH를 확정하면 원본 오더 확정 직후 처리로 이어집니다. 이전 팀·리더·순서·승수와 기존 19건을 유지합니다. 정적 검증을 통과했으며 실제 REMATCH 화면, 전환 시간과 온라인 호환성은 미검증입니다.
 
 『THE KING OF FIGHTERS XI』 PS2 일본판용 캐릭터 버그 수정 및 VS 재대전 메뉴 패치입니다. 사용자가 보유한 원본 ISO에 적용하는 **패치 파일만** 제공합니다.
 
@@ -238,30 +242,29 @@ KOF XI と原作のゲーム資料の権利は SNK に帰属します。非公�
 ### 준비물
 
 - 사용자가 보유한 일본판 SLPS-25660 / VER1.03 원본 ISO.
-- `node` 명령을 실행할 수 있는 Node.js 환경. 적용기는 내장 모듈만 사용하므로 별도 npm 설치가 필요 없습니다.
 - 별도의 새 ISO를 만들 여유 공간과 PS2 실행 환경. 게임·BIOS·PCSX2는 동봉하지 않습니다.
 
 추가 캐릭터 해금 세이브도 동봉하지 않습니다. 캐릭터 선택 가능 여부는 사용자의 게임 진행 및 시스템 세이브를 따릅니다.
 
 ### 적용 방법
 
-1. [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/initial-release)에서 `KOFXI-JP-Bugfix-Patch.zip`을 내려받아 압축을 풉니다.
+1. [Releases](https://github.com/hjp7208/kofxi-jp-bugfix-patch/releases/tag/rematch-order-update)에서 `KOFXI-JP-Bugfix-Patch.zip`을 내려받아 압축을 풉니다.
 2. 원본 ISO를 백업합니다. 다른 패치가 적용된 파일이 아닌 아래 지문의 원본을 사용합니다. CHD·7z를 적용기에 직접 입력하지 않습니다.
-3. 압축을 푼 폴더에서 PowerShell을 열고 다음처럼 실행합니다. 경로는 자신의 원본과 새 출력 경로로 바꿉니다.
+Windows(.NET Framework 4.8)에서는 Apply-Patch.exe를 열어 원본 ISO와 새 출력 경로를 선택하고 Apply를 누르세요. 최종 검증 후 진행률이 100%가 됩니다. 아래 명령을 사용할 때만 Node.js가 필요합니다.
 
 ```powershell
 node .\apply.cjs 'D:\Games\KOFXI-original-JP.iso' 'D:\Games\KOFXI-JP-Bugfix.iso'
 Get-FileHash -Algorithm SHA256 -LiteralPath 'D:\Games\KOFXI-JP-Bugfix.iso'
 ```
 
-입력과 출력은 서로 다른 파일이어야 합니다. 출력이나 임시 출력·기록 파일이 이미 있으면 거부하므로 사용하지 않은 새 출력 경로를 선택하세요. 원본이나 기존 저장 자료를 덮어쓰지 않습니다.
+입력과 출력은 서로 다른 파일이어야 합니다. 출력이나 임시 출력 파일이 이미 있으면 거부하므로 사용하지 않은 새 출력 경로를 선택하세요. 원본이나 기존 저장 자료를 덮어쓰지 않습니다.
 
 | 구분 | SHA-256 |
 | --- | --- |
 | 원본 입력 | `3c8b0d6e986815a747755b8fac0b33c05244b66a6aec6c6f9a0e4c6eb8b0883b` |
-| 패치 출력 | `cbb66a9158d20ce844e469e14610b268c9f90abe22e2a4198515b9f904db83fe` |
+| 패치 출력 | `92565080c97b9f5bc8458dc69f9e77bd96fecdc0dba9f8d32590acb9d4d68adf` |
 
-원본과 출력 크기는 각각 2,540,208,128 바이트입니다. 적용 후 출력 해시가 일치하는지 직접 확인하세요. 현재 고정 명세에는 `outputHash` 필드가 없으므로 자동 검사만으로 위 최종 지문 대조를 대신하지 않습니다. 출력 해시가 다르면 해당 파일을 검증된 패치본으로 사용하지 마세요.
+두 파일은 각각 2,540,208,128바이트입니다. 두 적용기 모두 출력 SHA-256을 자동 대조합니다.
 
 4. 출력 ISO를 PCSX2에서 실행합니다. 검증 환경은 공식 PCSX2 2.4.0 / Windows입니다. 게임의 시스템 세이브를 사용하려면 일본판 세이브가 들어 있는 메모리카드를 연결하고 실제 로드가 완료됐는지 확인하세요.
 

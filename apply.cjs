@@ -4,9 +4,9 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const spec=JSON.parse(fs.readFileSync(path.join(__dirname,'patch.json'),'utf8'));
 assert(process.argv.length===4,'Usage: node apply.cjs original.iso NEW-output.iso');
-const srcPath=fs.realpathSync(process.argv[2]),out=path.resolve(process.argv[3]),temp=out+'.building',report=out+'.json';
+const srcPath=fs.realpathSync(process.argv[2]),out=path.resolve(process.argv[3]),temp=out+'.building';
 assert(out.toLowerCase()!==srcPath.toLowerCase(),'Never overwrite input');
-for(const p of [out,temp,report])assert(!fs.existsSync(p),'Output exists: '+p);
+for(const p of [out,temp])assert(!fs.existsSync(p),'Output exists: '+p);
 const digest=b=>crypto.createHash('sha256').update(b).digest('hex');
 function hash(p){const fd=fs.openSync(p,'r'),h=crypto.createHash('sha256'),b=Buffer.alloc(4<<20);try{let n;while((n=fs.readSync(fd,b,0,b.length,null)))h.update(b.subarray(0,n));}finally{fs.closeSync(fd);}return h.digest('hex');}
 function read(fd,p,n){const b=Buffer.alloc(n);assert.equal(fs.readSync(fd,b,0,n,p),n);return b;}
@@ -37,7 +37,7 @@ for(let pos=0;pos<spec.inputSize;pos+=4<<20){
 }
 assert.equal(inHash.digest('hex'),spec.inputHash);assert.equal(fs.fstatSync(dst).size,spec.inputSize);
 fs.closeSync(src);fs.closeSync(dst);
-const outputHash=outHash.digest('hex');if(spec.outputHash)assert.equal(outputHash,spec.outputHash);
+const outputHash=outHash.digest('hex');assert.equal(outputHash,spec.outputHash);assert.equal(outputHash,'92565080c97b9f5bc8458dc69f9e77bd96fecdc0dba9f8d32590acb9d4d68adf');
 assert.equal(hash(srcPath),spec.inputHash,'Original changed during build');assert.equal(hash(temp),outputHash,'Output reread mismatch');
 const result={inputHash:spec.inputHash,outputHash,bytesCompared:compared,changedBytes:changed,operations:changes.length,ids:spec.ids,gameExecuted:false,fullAllowlistPassed:true,outputReread:true,originalPreserved:true};
-fs.renameSync(temp,out);fs.writeFileSync(report,JSON.stringify(result,null,2),{flag:'wx'});console.log(JSON.stringify(result));
+fs.renameSync(temp,out);console.log(JSON.stringify(result));

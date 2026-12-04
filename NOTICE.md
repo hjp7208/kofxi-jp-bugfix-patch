@@ -13,10 +13,10 @@ Project-owned code, patch implementations and documentation are provided under t
 
 Earlier development used KOF XI Mad Gear Edition as a reference and its ISO-reading tooling in the build chain: https://github.com/ATG213/KOFXI-Mad-Gear-Edition (ps2-v1.6.1, commit 60fdad4e6b33f0b2f919f7c0144012e397d2ec1c). Those tools and their graphics resources are not distributed in this package. Use of a build/reference tool alone does not make its license the license of this independently implemented output. The former reference-license attachment has therefore been removed; this does not change upstream rights or licenses.
 
-Node.js and PCSX2 are external prerequisites, not bundled software. Their respective rights and licenses remain with their authors.
+Node.js (optional CLI path) and PCSX2 are external software, not bundled software. Their respective rights and licenses remain with their authors.
 
 ## Game rights and validation
 
 THE KING OF FIGHTERS XI and its original data, graphics and music belong to SNK. This is an unofficial fan project, not affiliated with SNK. No game, BIOS, complete ISO, extracted game assets, emulator or save files are distributed. The project MIT license grants no rights to those materials.
 
-See [VALIDATION.md](VALIDATION.md) for the existing verification scope and limitations. This license/documentation revision does not change game code or add gameplay validation.
+See [VALIDATION.md](VALIDATION.md) for the existing verification scope and limitations. The current release updates the REMATCH transition and adds a Windows Forms patcher built from the project source.

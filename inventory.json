@@ -1,6 +1,26 @@
 {
-  "scope": "All package files except inventory.json itself. Archive hash is recorded separately to avoid circular hashing.",
+  "scope": "All user ZIP entries except inventory.json",
   "files": [
+    {
+      "path": "Apply-Patch.exe",
+      "size": 19456,
+      "sha256": "788154324bd0421cdb5ea3db53e038044922c2647e11dde63a4ac72e934ce189"
+    },
+    {
+      "path": "Apply-Patch.exe.config",
+      "size": 158,
+      "sha256": "4f088a62297160c870faa3e293327f2641a47a8ec4f28cda527230e516a4f187"
+    },
+    {
+      "path": "apply.cjs",
+      "size": 3781,
+      "sha256": "68ca504205eaac15b95a87aee6d62a57a744ac5227b8be91172b90f48ce30c80"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 1647,
+      "sha256": "d7c358e4fd78213762d0c36963d9228a58c15a1ae03d4eac9b158459875fb960"
+    },
     {
       "path": "LICENSE",
       "size": 1064,
@@ -8,28 +28,23 @@
     },
     {
       "path": "NOTICE.md",
-      "size": 2647,
-      "sha256": "c2114fae6af286676ca365ce9bcbbda1613e27ec2c29219ae3e59f5d842e3a0c"
-    },
-    {
-      "path": "README.md",
-      "size": 20489,
-      "sha256": "5b4e07b1ac0d79dfa87869ca7d6b70cc0cc62f8e5ab35a72ea06daf82b8955ab"
-    },
-    {
-      "path": "VALIDATION.md",
-      "size": 3039,
-      "sha256": "066a20d111c423bf145f351cef4096c9f5aeded87d0784d101e58806e79e8210"
-    },
-    {
-      "path": "apply.cjs",
-      "size": 3801,
-      "sha256": "13e33fdb059fcd04f743c5f795fe7f9a71fb983d3012d977f83017ce685936ed"
+      "size": 2687,
+      "sha256": "4b257c0ad90064e1ebb73e6e5632b6d4cd5224a2b62703cc7a496a97e72513e7"
     },
     {
       "path": "patch.json",
-      "size": 15882,
-      "sha256": "9af6e68c8682d9dc8d1b3bd1a40d868fc48a79b6d3bdc519cf270201f475434e"
+      "size": 35054,
+      "sha256": "f5794c79dbef46bc2d694ac4d78c52dc243e3becd745973a8ad7169f1145f1cb"
+    },
+    {
+      "path": "README.md",
+      "size": 20350,
+      "sha256": "9ef9f911a67c888bb262d023656fef036421371e5f3a805ca1db4db8243043a9"
+    },
+    {
+      "path": "VALIDATION.md",
+      "size": 3199,
+      "sha256": "71b6d446f26805c931bd9c230f6eec4edee535b644b8f95e91e560296e83cdcf"
     }
   ]
 }
