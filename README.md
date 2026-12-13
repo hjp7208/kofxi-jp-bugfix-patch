@@ -14,7 +14,6 @@ A character bugfix and VS rematch menu patch for the Japanese PS2 version of *TH
 - 19 confirmed bug fixes related to PS2 additional characters.
 - A post-match menu for rematches, order/leader selection, member selection and returning to the main menu.
 - Original Japanese visuals and startup credits preserved.
-- No quick-rematch shortcut, INPUT/practice extras, theme, additional logo or online functionality.
 
 This is not a balance patch that arbitrarily changes character performance. Bugs already present in the arcade version were not targeted.
 
@@ -105,7 +104,6 @@ PS2 日本版『THE KING OF FIGHTERS XI』向けのキャラクターバグ修�
 - PS2 追加キャラクターに関する、確認済みのバグ修正 19 件。
 - 対戦終了後の再戦、順番・リーダー選択、メンバー選択、メインメニューへの復帰。
 - 日本版オリジナルの画面と起動時クレジットを維持。
-- クイックリマッチのショートカット、INPUT・プラクティス追加機能、テーマ、追加ロゴ、オンライン機能は含みません。
 
 キャラクター性能を任意に調整するバランスパッチではありません。アーケード版にもともと存在するバグは修正対象としていません。
 
@@ -197,7 +195,6 @@ KOF XI と原作のゲーム資料の権利は SNK に帰属します。非公�
 - PS2 추가 캐릭터와 관련된 확정 버그 수정 19건.
 - 대전 종료 후 재대전·순서/리더 선택·멤버 선택·메인 메뉴 복귀 메뉴.
 - 일본판 원본 화면과 시작 크레딧 유지.
-- 퀵리매치·INPUT/연습 추가 기능·테마·추가 로고·온라인 기능은 포함하지 않습니다.
 
 이 패치는 캐릭터 성능을 임의로 조정하는 밸런스 패치가 아닙니다. 아케이드판에 원래 존재하던 버그는 수정 대상으로 삼지 않았습니다.
 
