@@ -5,7 +5,7 @@
 <a id="english"></a>
 ## English
 
-[Release history](NOTICE.md#release-history) · [Licensing for MGE adaptations](NOTICE.md#mge-adaptations)
+[Release history](NOTICE.md#release-history)
 
 A character bugfix and VS rematch menu patch for the Japanese PS2 version of *THE KING OF FIGHTERS XI*. Only patch files are distributed; apply them to an original ISO you own.
 
@@ -96,7 +96,7 @@ KOF XI and the original game materials belong to SNK. This is an unofficial fan 
 <a id="japanese"></a>
 ## 日本語
 
-[リリース履歴](NOTICE.md#release-history) · [MGE 改変版のライセンス条件](NOTICE.md#mge-adaptations)
+[リリース履歴](NOTICE.md#release-history)
 
 PS2 日本版『THE KING OF FIGHTERS XI』向けのキャラクターバグ修正・VS 再戦メニューパッチです。配布するのは**パッチファイルのみ**です。ご自身が所有する未改変の ISO に適用してください。
 
@@ -188,7 +188,7 @@ KOF XI と原作のゲーム資料の権利は SNK に帰属します。非公�
 <a id="korean"></a>
 ## 한국어
 
-[릴리스 이력](NOTICE.md#release-history) · [MGE 파생물의 라이선스 조건](NOTICE.md#mge-adaptations)
+[릴리스 이력](NOTICE.md#release-history)
 
 『THE KING OF FIGHTERS XI』 PS2 일본판용 캐릭터 버그 수정 및 VS 재대전 메뉴 패치입니다. 사용자가 보유한 원본 ISO에 적용하는 **패치 파일만** 제공합니다.
 
