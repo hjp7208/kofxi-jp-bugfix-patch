@@ -1,0 +1,22 @@
+KOF XI Mad Gear Edition
+Copyright ATG
+
+This work (the patchers, hack builders, toolkit source code and documentation in this repository, including source/) is licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+
+Short version (the legal code below is what counts): you may share and adapt this work for noncommercial purposes,
+as long as you give appropriate credit (ATG, KOF XI Mad Gear Edition, with a link to
+https://github.com/ATG213/KOFXI-Mad-Gear-Edition), say if you made changes, and release your adaptations under the
+same license.
+
+Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Summary:    https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Third-party parts
+- HIT BOX drawer (source/toolkit/hitbox_ps2.py and the HIT BOX part of the PS2 patch): based on the code of Vans (vans1belmont,
+  https://github.com/vans1belmont/kofxi-international), CC BY-NC-SA 4.0, used and modified with his permission.
+  The hitbox colours and draw order follow the hitbox viewer of odabugs (https://github.com/odabugs).
+- source/arcade/hacks/aw_crypto.py: cipher tables ported from MAME, BSD-3-Clause (see the header of that file).
+
+This license covers the mod only. The King of Fighters XI and all of its data, graphics and music belong to SNK; no
+game data is included, you need your own copy of the game. Unofficial fan project, not affiliated with SNK.
