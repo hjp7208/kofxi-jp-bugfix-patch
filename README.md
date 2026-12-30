@@ -28,7 +28,7 @@ This standalone patch produces the same game image as the QR edition used in [KO
 
 ## Downloads
 
-Use **KOFXI-JP-Bugfix-Patch-v0.3.3-Win64.zip** for the desktop app. The earlier KOFXI-JP-Bugfix-Patch.zip is the optional command-line package and requires Node.js. GitHub source archives do not contain compiled executables.
+Use **KOFXI-JP-Bugfix-Patch-v0.3.3-Win64.zip** for the desktop app. GitHub source archives do not contain compiled executables.
 
 To rebuild from the current repository main branch with .NET Framework 4.8 and the official Node.js 26.13.0 x64 binary, run `.\source\build.ps1 -Destination ..\Win64 -NodePath C:\Tools\node.exe` in PowerShell. Use a new destination outside the checkout.
 
